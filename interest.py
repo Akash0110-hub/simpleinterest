@@ -1,12 +1,8 @@
-# Program to calculate Simple Interest
+import sys
 
-# Taking input from the user
-principal = float(input("Enter the Principal Amount: "))
-rate = float(input("Enter the Rate of Interest: "))
-time = float(input("Enter the Time (in years): "))
+principal = float(sys.argv[1])
+rate = float(sys.argv[2])
+time = float(sys.argv[3])
 
-# Calculating Simple Interest
 simple_interest = (principal * rate * time) / 100
-
-# Displaying the result
-print("The Simple Interest is:", simple_interest)
+print("Simple Interest:", simple_interest)
